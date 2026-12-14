@@ -1,0 +1,32 @@
+{
+ "version": "https://jsonfeed.org/version/1.1",
+ "title": "Deals & Days Out",
+ "home_page_url": "https://midnightmichigan.github.io/deals-and-days-out/",
+ "feed_url": "https://midnightmichigan.github.io/deals-and-days-out/feed.json",
+ "description": "The internet's home for the best deals, freebies, family events, and days out. Helping families save money and make memories — one deal at a time.",
+ "items": [
+  {
+   "id": "https://midnightmichigan.github.io/deals-and-days-out/articles/week-food-deals-dec-7-2026.html",
+   "url": "https://midnightmichigan.github.io/deals-and-days-out/articles/week-food-deals-dec-7-2026.html",
+   "title": "This week's food deals: Domino's 50% off, KFC $10 nugget bucket today, ALDI and Meijer grocery prices",
+   "summary": "Five verified food deals worth your time this week — Domino's half-price pizza through Dec 9, a today-only KFC bucket, and the ALDI and Meijer grocery prices that actually beat the shelf.",
+   "date_published": "2026-12-07T12:00:00Z"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/deals-and-days-out/articles/submit-a-deal-tip.html",
+   "url": "https://midnightmichigan.github.io/deals-and-days-out/articles/submit-a-deal-tip.html",
+   "title": "Spotted a deal? Send us a tip — here's how",
+   "summary": "See a price drop, a freebie, or a great family event? Send it our way — the best tips get posted, with credit if you want it.",
+   "date_published": "2026-10-12T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/deals-and-days-out/assets/img/submit-tip-card.png"
+  },
+  {
+   "id": "https://midnightmichigan.github.io/deals-and-days-out/articles/welcome-to-deals-and-days-out.html",
+   "url": "https://midnightmichigan.github.io/deals-and-days-out/articles/welcome-to-deals-and-days-out.html",
+   "title": "Welcome to Deals & Days Out — your new home for deals, freebies, and days out",
+   "summary": "We're officially open! Here's what Deals & Days Out is, what you'll find here, and how to never miss a deal.",
+   "date_published": "2026-10-12T12:00:00Z",
+   "image": "https://midnightmichigan.github.io/deals-and-days-out/assets/img/welcome-deals-card.png"
+  }
+ ]
+}
