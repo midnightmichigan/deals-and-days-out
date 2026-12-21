@@ -1,0 +1,19 @@
+{
+ "name": "Deals & Days Out",
+ "short_name": "Deals & Days Out",
+ "description": "The internet's home for the best deals, freebies, family events, and days out. Helping families save money and make memories — one deal at a time.",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "background_color": "#9a3412",
+ "theme_color": "#9a3412",
+ "lang": "en-US",
+ "icons": [
+  {
+   "src": "assets/img/submit-tip-card.png",
+   "type": "image/png",
+   "purpose": "any",
+   "sizes": "1200x630"
+  }
+ ]
+}
